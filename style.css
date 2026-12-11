@@ -292,3 +292,27 @@ header nav a:focus-visible {
         transform: none;
     }
 }
+
+/* Interactive food pictures */
+.food-gallery img {
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+@media (hover: hover) {
+    .food-gallery img:hover {
+        transform: scale(1.05);
+        box-shadow: 0 5px 15px rgba(244, 197, 66, 0.6);
+    }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .food-gallery img {
+        transition: none;
+    }
+
+    .food-gallery img:hover {
+        transform: none;
+    }
+}
