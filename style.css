@@ -1,0 +1,97 @@
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Website background and font */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFF9E8;
+    background-image: url("dominican-platanos.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #70452D;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Website header */
+header {
+    background-color: rgba(36, 75, 53, 0.88);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+/* Navigation links */
+nav a {
+    color: #F4C542;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* Main content */
+main {
+    max-width: 850px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+/* Transparent content boxes */
+section {
+    background-color: rgba(255, 249, 232, 0.93);
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Section headings */
+h2 {
+    color: #244B35;
+    border-bottom: 3px solid #F4C542;
+    padding-bottom: 10px;
+}
+
+/* Website footer */
+footer {
+    background-color: rgba(36, 75, 53, 0.88);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile-friendly design */
+@media (max-width: 600px) {
+    body {
+        background-attachment: scroll;
+        background-position: left center;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    nav a {
+        margin: 0 8px;
+    }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
