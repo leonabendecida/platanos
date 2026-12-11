@@ -177,7 +177,7 @@ header {
 }
 
 /* Navigation bar */
-header nav {
+.site-nav {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
@@ -186,15 +186,15 @@ header nav {
 }
 
 /* Navigation links */
-header nav a {
+.site-nav a {
     padding: 8px 16px;
     margin: 0;
     border-radius: 25px;
     transition: background-color 0.3s, color 0.3s;
 }
 
-header nav a:hover,
-header nav a:focus-visible {
+.site-nav a:hover,
+.site-nav a:focus-visible {
     background-color: #F4C542;
     color: #244B35;
 }
@@ -267,11 +267,11 @@ header nav a:focus-visible {
         background-position: left center;
     }
 
-    header nav {
+    .site-nav {
         gap: 4px;
     }
 
-    header nav a {
+    .site-nav a {
         padding: 8px 10px;
         font-size: 14px;
     }
@@ -284,7 +284,7 @@ header nav a:focus-visible {
 /* Respect accessibility preferences */
 @media (prefers-reduced-motion: reduce) {
     .hero-button,
-    header nav a {
+    .site-nav a {
         transition: none;
     }
 
@@ -395,4 +395,19 @@ footer hr {
     height: auto;
     margin-bottom: 15px;
     border-radius: 4px;
+}
+/* Sticky navigation menu */
+.site-nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: rgba(36, 75, 53, 0.95);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Prevent navigation from covering headings */
+section,
+#top {
+    scroll-margin-top: 90px;
 }
