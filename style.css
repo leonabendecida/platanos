@@ -141,11 +141,12 @@ footer {
     }
 }
 
+
 /* Cooking video gallery */
 .video-gallery {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
+    gap: 25px;
     text-align: center;
 }
 
@@ -154,13 +155,15 @@ footer {
 }
 
 .video-gallery iframe {
+    display: block;
     width: 100%;
+    height: auto;
     aspect-ratio: 16 / 9;
     border: none;
     border-radius: 12px;
 }
 
-/* Videos on mobile devices */
+/* Video layout on mobile */
 @media (max-width: 600px) {
     .video-gallery {
         grid-template-columns: 1fr;
