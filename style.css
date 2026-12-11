@@ -140,3 +140,29 @@ footer {
         height: auto;
     }
 }
+
+/* Cooking video gallery */
+.video-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    text-align: center;
+}
+
+.video-gallery h3 {
+    color: #244B35;
+}
+
+.video-gallery iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: none;
+    border-radius: 12px;
+}
+
+/* Videos on mobile devices */
+@media (max-width: 600px) {
+    .video-gallery {
+        grid-template-columns: 1fr;
+    }
+}
