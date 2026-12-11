@@ -316,3 +316,18 @@ header nav a:focus-visible {
         transform: none;
     }
 }
+/* Elegant typography */
+main h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(24px, 3vw, 32px);
+}
+
+main h3,
+.food-gallery figcaption {
+    font-family: Georgia, serif;
+}
+
+/* Section spacing */
+section {
+    margin-bottom: 45px;
+}
