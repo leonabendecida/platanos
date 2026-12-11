@@ -169,3 +169,126 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+
+/* Hero banner */
+header {
+    padding: 0;
+    background-color: #244B35;
+}
+
+/* Navigation bar */
+header nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 15px;
+}
+
+/* Navigation links */
+header nav a {
+    padding: 8px 16px;
+    margin: 0;
+    border-radius: 25px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+header nav a:hover,
+header nav a:focus-visible {
+    background-color: #F4C542;
+    color: #244B35;
+}
+
+/* Dominican scenery */
+.hero-image {
+    height: 320px;
+    background-image: url("dominican-platanos.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+/* Hero text */
+.hero {
+    padding: 35px 20px 45px;
+    text-align: center;
+}
+
+.tagline {
+    color: #F4C542;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(45px, 8vw, 85px);
+    color: #F4C542;
+    margin: 10px 0 0;
+}
+
+.hero h2 {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: clamp(22px, 4vw, 32px);
+    color: #FFF9E8;
+    border: none;
+    margin: 0;
+}
+
+.hero-subtitle {
+    display: block;
+    color: #FFF9E8;
+    font-size: 18px;
+    margin: 15px 0 25px;
+}
+
+/* Explore button */
+.hero-button {
+    display: inline-block;
+    background-color: #F4C542;
+    color: #244B35;
+    padding: 14px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.hero-button:hover {
+    background-color: #FFF9E8;
+    transform: translateY(-3px);
+}
+
+/* Mobile hero layout */
+@media (max-width: 600px) {
+    .hero-image {
+        height: 220px;
+        background-position: left center;
+    }
+
+    header nav {
+        gap: 4px;
+    }
+
+    header nav a {
+        padding: 8px 10px;
+        font-size: 14px;
+    }
+
+    .tagline {
+        letter-spacing: 1px;
+    }
+}
+
+/* Respect accessibility preferences */
+@media (prefers-reduced-motion: reduce) {
+    .hero-button,
+    header nav a {
+        transition: none;
+    }
+
+    .hero-button:hover {
+        transform: none;
+    }
+}
