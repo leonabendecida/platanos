@@ -381,3 +381,18 @@ footer hr {
     background-color: #F4C542;
     color: #244B35;
 }
+/* Dominican flag icons */
+.flag-icon {
+    width: 25px;
+    height: auto;
+    vertical-align: middle;
+    margin-right: 8px;
+    border-radius: 2px;
+}
+
+.footer-flag {
+    width: 55px;
+    height: auto;
+    margin-bottom: 15px;
+    border-radius: 4px;
+}
