@@ -331,3 +331,53 @@ main h3,
 section {
     margin-bottom: 45px;
 }
+
+/* Personalized footer */
+footer {
+    background-color: rgba(36, 75, 53, 0.95);
+    padding: 40px 20px;
+}
+
+.footer-title {
+    font-family: Georgia, serif;
+    font-style: italic;
+    color: #F4C542;
+    border: none;
+    margin: 0;
+}
+
+.footer-message {
+    display: block;
+    margin-bottom: 20px;
+}
+
+footer hr {
+    max-width: 500px;
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    margin: 25px auto;
+}
+
+.background-credit {
+    display: block;
+    margin: 15px 0;
+    color: #FFF9E8;
+}
+
+/* Back-to-top button */
+.back-to-top {
+    display: inline-block;
+    color: #F4C542;
+    border: 1px solid #F4C542;
+    padding: 10px 22px;
+    margin-top: 15px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-to-top:hover,
+.back-to-top:focus-visible {
+    background-color: #F4C542;
+    color: #244B35;
+}
